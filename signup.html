@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>엽서 신청 | 민준이의 포트폴리오</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Gowun+Batang:wght@400;700&family=Nanum+Pen+Script&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header">
+    <h1>민준이의 포트폴리오</h1>
+    <nav><a href="index.html">홈</a><a href="signup.html">엽서 신청</a></nav>
+  </header>
+  <main>
+    <section class="card">
+      <span class="note">새 작업 소식을 받아보세요</span>
+      <h2>엽서 신청</h2>
+      <form id="signup-form" novalidate>
+        <p>
+          <label for="userid">아이디 (영문 소문자와 숫자 4~12자)</label><br>
+          <input type="text" id="userid" maxlength="12" autocomplete="username">
+        </p>
+        <p>
+          <label for="name">이름</label><br>
+          <input type="text" id="name" maxlength="20" autocomplete="name">
+        </p>
+        <p>
+          <label for="email">이메일</label><br>
+          <input type="email" id="email" maxlength="100" autocomplete="email">
+        </p>
+        <p class="consent">
+          <input type="checkbox" id="consent">
+          <label for="consent">개인정보 수집·이용에 동의합니다. (수집 항목: 아이디, 이름, 이메일 / 보관 기간: 회원 탈퇴 시까지)</label>
+        </p>
+        <p>
+          <button type="submit" id="submit-btn">엽서 신청하기</button>
+        </p>
+        <p id="save-msg" class="msg" role="status" aria-live="polite"></p>
+      </form>
+      <p class="notice">비밀번호는 이 예제에서 수집하지 않습니다. 실습에는 가상의 정보만 입력하세요.</p>
+    </section>
+  </main>
+  <!-- 순서: jQuery → 가입 처리 -->
+  <script src="jquery.min.js"></script>
+  <script src="signup.js"></script>
+</body>
+</html>
